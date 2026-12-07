@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Elite Products - Official List</title>
+  <style>
+    body { font-family: 'Helvetica Neue', Arial, sans-serif; padding: 40px; background-color: #f6f7f9; color: #2e343c }
+    h1 { color: #ff5252; text-align:center}
+    h2 { border-bottom:solid thin rgba(0 ,0 ,0 .1)}
+    table { width :100% ;border-collapse collapse;margin-bottom :4em}
+
+ th td border bottom solid thin rgba(69 ,91 ,158 .3)
+ tr odd background white
+
+ /* Style for Elite header */
+.elite-badge{
+display inline block;
+background linear-gradient(to right,#ff5a7d#d93b6c);
+color white;
+padding .4em.8em;
+font-size small uppercas bolder
+text-align center;
+
+</style>
+
+</head>
+
+<body>
+
+<hgroup style= "text-align:center" >
+<H H G R O U P >
+<SPAN CLASS = "ELITE-BADGE">ELITE PRODUCTS </SPAN></H H G R O U P >
+
+<p><a href="https://github.com/yourusername/elite-products">View on GitHub &middot;</a></p>
+
+<table id ="product-table" >
+<thead><tr ><TH > PRODUCT NAME </TH >< TH > DESCRIPTION / FUNCTION </ TH ></TR ></THEAD
+<TBODY ID = products"
+
+<tr><td>RUST</TD><TD>The official survival game.</TD></TR>
+<tr><td>HWID SPOOFER</TD><T D>A tool that changes your hardware ID to bypass game bans.</T D></ TR >
+
+<TR >< TD >GAME ACCOUNTS<TD>A collection of premium, pre-verified game accounts for popular titles.</ T D
